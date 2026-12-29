@@ -1,12 +1,12 @@
 # RickThePianist — Free Printable Piano Sheet Music PDFs & Felt Piano Tutorials
 
-> Official piano sheet music library and practice hub by RickThePianist (`https://www.youtube.com/@rickthepianist`). Offers 11 100% legal Public Domain printable piano sheet music PDFs (US Letter 8.5x11 in & A4) at $0 cost, 31 solo felt-piano chord & practice guides, interactive free piano tools, and calm zero-copyright-claim Christmas, Classical, and Deep Focus Study piano playlists.
+> Official piano sheet music library and practice hub by RickThePianist (`https://www.youtube.com/@rickthepianist`). Offers 11 100% legal Public Domain printable piano sheet music PDFs (US Letter 8.5x11 in & A4) at $0 cost, 45 solo felt-piano chord & practice guides, interactive free piano tools, and calm zero-copyright-claim Christmas, Classical, and Deep Focus Study piano playlists.
 
 ## Core Downloads & Storefront
 - [Free 11-Song Public Domain Piano Sheet Pack ($0+ PDF)](https://rickthepianist.gumroad.com/l/free-piano-sheets): Instant printable US Letter & A4 PDF bundle of 11 verified Public Domain Christmas & Classical piano arrangements.
 - [44-Page Winter & Classical Felt Piano Sheet Book + 11 MIDIs ($9.99)](https://rickthepianist.gumroad.com/l/winter-classical-piano-book): Complete engraved collection with MIDI practice files.
 - [RickThePianist YouTube Channel](https://www.youtube.com/@rickthepianist): 3D perspective falling-notes felt piano Shorts, 1-hour+ Christmas & Study playlists, and 0-claim Public Domain live streams.
-- [Main Hub Home](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/): Browse all 42 pieces by mood, key, BPM, and difficulty.
+- [Main Hub Home](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/): Browse all 56 pieces by mood, key, BPM, and difficulty.
 
 ## Free Interactive Piano Tools
 - [Piano Chord Finder & Key Transposer](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/tools/piano-chord-finder-transposer.html): Interactive chord voicings and instant key transposition.
@@ -32,7 +32,7 @@
 - [Auld Lang Syne (New Year Piano) — Robert Burns / Traditional](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/auld-lang-syne-new-year-piano.html): Free printable US Letter & A4 PDF | Key: F major | Tempo: 72 BPM (4/4) | Difficulty: Early Intermediate | Range: C2-E6.
 - [We Wish You a Merry Christmas — Traditional Holiday Carol](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/we-wish-you-a-merry-christmas.html): Free printable US Letter & A4 PDF | Key: G major | Tempo: 112 BPM (4/4) | Difficulty: Upper Intermediate | Range: G1-C7.
 
-## Solo Felt Piano Tutorials & Chord Guides (31 Pieces)
+## Solo Felt Piano Tutorials & Chord Guides (45 Pieces)
 - [Stop The Wedding! — Ashe](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/stop-the-wedding.html): Felt piano chords & practice guide | Key: E major | 136 BPM | Intermediate.
 - [Die With A Smile — Lady Gaga & Bruno Mars](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/die-with-a-smile.html): Felt piano chords & practice guide | Key: A major | 78 BPM | Intermediate.
 - [APT. — ROSÉ & Bruno Mars](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/apt.html): Felt piano chords & practice guide | Key: C minor | 149 BPM | Upper Intermediate.
@@ -41,18 +41,18 @@
 - [Interstellar Main Theme (Cornfield Chase) — Hans Zimmer](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/interstellar-main-theme-cornfield-chase.html): Felt piano chords & practice guide | Key: E minor | 99 BPM | Intermediate.
 - [Merry-Go-Round of Life (Howl's Moving Castle) — Joe Hisaishi](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/merry-go-round-of-life-howl-s-moving-castle.html): Felt piano chords & practice guide | Key: D minor | 76 BPM | Intermediate.
 - [All I Want For Christmas Is You — Mariah Carey](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/all-i-want-for-christmas-is-you.html): Felt piano chords & practice guide | Key: G major | 112 BPM | Upper Intermediate.
+- [Angels We Have Heard on High — Traditional French Carol (1862)](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/angels-we-have-heard-on-high.html): Felt piano chords & practice guide | Key: F major | 80 BPM | Intermediate.
 - [Arcade — Duncan Laurence](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/arcade.html): Felt piano chords & practice guide | Key: F major | 112 BPM | Early Intermediate.
 - [Atlantis — Seafret](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/atlantis.html): Felt piano chords & practice guide | Key: A minor | 99 BPM | Upper Intermediate.
 - [Babydoll — Jamie Miller](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/babydoll.html): Felt piano chords & practice guide | Key: F major | 117 BPM | Intermediate.
 - [back to friends — sombr](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/back-to-friends.html): Felt piano chords & practice guide | Key: Db major | 96 BPM | Early Intermediate.
 - [Birds of a Feather — Billie Eilish](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/birds-of-a-feather.html): Felt piano chords & practice guide | Key: D major | 103 BPM | Intermediate.
+- [Chờ Người — Tình Bơ Vơ — Lam Phương](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/cho-nguoi-tinh-bo-vo.html): Felt piano chords & practice guide | Key: Eb major | 74 BPM | Upper Intermediate.
+- [Consolation, Op. 30 No. 3 — Felix Mendelssohn (1835)](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/consolation-op-30-no-3.html): Felt piano chords & practice guide | Key: Eb major | 72 BPM | Intermediate.
 - [Happy New Year — ABBA](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/happy-new-year.html): Felt piano chords & practice guide | Key: A major | 96 BPM | Early Intermediate.
-- [Kết Thúc Và Chia Tay — Nam Em](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/ket-thuc-va-chia-tay.html): Felt piano chords & practice guide | Key: F# minor | 89 BPM | Early Intermediate.
-- [La Maritza — Sylvie Vartan](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/la-maritza.html): Felt piano chords & practice guide | Key: D minor | 120 BPM | Intermediate.
-- [Last Christmas — George Michael / Wham!](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/last-christmas.html): Felt piano chords & practice guide | Key: D major | 106 BPM | Upper Intermediate.
-- [Mariage d'Amour — Paul de Senneville](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/mariage-d-amour.html): Felt piano chords & practice guide | Key: G minor | 81 BPM | Intermediate.
-- [Người Điên Nặng — tlinh](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/nguoi-ien-nang.html): Felt piano chords & practice guide | Key: E minor | 106 BPM | Early Intermediate.
-- [Người Ấy — Trịnh Thăng Bình](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/nguoi-ay.html): Felt piano chords & practice guide | Key: Db major | 114 BPM | Early Intermediate.
+- [Huron Carol ('Twas in the Moon of Wintertime) — Traditional 16th-Century Carol](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/huron-carol-twas-in-the-moon-of-wintertime.html): Felt piano chords & practice guide | Key: G minor | 120 BPM | Upper Intermediate.
+- [Impromptu in A-Flat Major (Op. 90 No. 4) — Franz Schubert (1827)](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/impromptu-in-a-flat-major-op-90-no-4.html): Felt piano chords & practice guide | Key: Ab major | 92 BPM | Intermediate.
+- [Jesu, Joy of Man's Desiring (BWV 147) — Johann Sebastian Bach (1723)](https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/jesu-joy-of-man-s-desiring-bwv-147.html): Felt piano chords & practice guide | Key: G major | 82 BPM | Early Intermediate.
 
 ## Extended Catalog
 - [Full Machine-Readable Catalog (llms-full.txt)](https://trantrunghieuvns.github.io/llms-full.txt)
@@ -80,24 +80,38 @@
 | Interstellar Main Theme (Cornfield Chase) | Hans Zimmer | Tutorial & Chord Guide | E minor | 99 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/interstellar-main-theme-cornfield-chase.html |
 | Merry-Go-Round of Life (Howl's Moving Castle) | Joe Hisaishi | Tutorial & Chord Guide | D minor | 76 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/merry-go-round-of-life-howl-s-moving-castle.html |
 | All I Want For Christmas Is You | Mariah Carey | Tutorial & Chord Guide | G major | 112 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/all-i-want-for-christmas-is-you.html |
+| Angels We Have Heard on High | Traditional French Carol (1862) | Tutorial & Chord Guide | F major | 80 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/angels-we-have-heard-on-high.html |
 | Arcade | Duncan Laurence | Tutorial & Chord Guide | F major | 112 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/arcade.html |
 | Atlantis | Seafret | Tutorial & Chord Guide | A minor | 99 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/atlantis.html |
 | Babydoll | Jamie Miller | Tutorial & Chord Guide | F major | 117 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/babydoll.html |
 | back to friends | sombr | Tutorial & Chord Guide | Db major | 96 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/back-to-friends.html |
 | Birds of a Feather | Billie Eilish | Tutorial & Chord Guide | D major | 103 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/birds-of-a-feather.html |
+| Chờ Người — Tình Bơ Vơ | Lam Phương | Tutorial & Chord Guide | Eb major | 74 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/cho-nguoi-tinh-bo-vo.html |
+| Consolation, Op. 30 No. 3 | Felix Mendelssohn (1835) | Tutorial & Chord Guide | Eb major | 72 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/consolation-op-30-no-3.html |
 | Happy New Year | ABBA | Tutorial & Chord Guide | A major | 96 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/happy-new-year.html |
+| Huron Carol ('Twas in the Moon of Wintertime) | Traditional 16th-Century Carol | Tutorial & Chord Guide | G minor | 120 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/huron-carol-twas-in-the-moon-of-wintertime.html |
+| Impromptu in A-Flat Major (Op. 90 No. 4) | Franz Schubert (1827) | Tutorial & Chord Guide | Ab major | 92 | 3/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/impromptu-in-a-flat-major-op-90-no-4.html |
+| Jesu, Joy of Man's Desiring (BWV 147) | Johann Sebastian Bach (1723) | Tutorial & Chord Guide | G major | 82 | 3/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/jesu-joy-of-man-s-desiring-bwv-147.html |
 | Kết Thúc Và Chia Tay | Nam Em | Tutorial & Chord Guide | F# minor | 89 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/ket-thuc-va-chia-tay.html |
 | La Maritza | Sylvie Vartan | Tutorial & Chord Guide | D minor | 120 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/la-maritza.html |
 | Last Christmas | George Michael / Wham! | Tutorial & Chord Guide | D major | 106 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/last-christmas.html |
+| Let All Mortal Flesh Keep Silence (Picardy) | Traditional 17th-Century French Carol | Tutorial & Chord Guide | D minor | 120 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/let-all-mortal-flesh-keep-silence-picardy.html |
 | Mariage d'Amour | Paul de Senneville | Tutorial & Chord Guide | G minor | 81 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/mariage-d-amour.html |
 | Người Điên Nặng | tlinh | Tutorial & Chord Guide | E minor | 106 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/nguoi-ien-nang.html |
 | Người Ấy | Trịnh Thăng Bình | Tutorial & Chord Guide | Db major | 114 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/nguoi-ay.html |
 | Như Một Người Rưng | OSAD x Hà An Huy | Tutorial & Chord Guide | Eb minor | 99 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/nhu-mot-nguoi-rung.html |
+| Nếu Như Ta Chẳng Còn | MCK | Tutorial & Chord Guide | D minor | 92 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/neu-nhu-ta-chang-con.html |
+| Prelude in C-Sharp Minor (BWV 849) | Johann Sebastian Bach (1722) | Tutorial & Chord Guide | C# minor | 66 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/prelude-in-c-sharp-minor-bwv-849.html |
+| Sarabande in G Minor | George Frideric Handel | Tutorial & Chord Guide | G minor | 72 | 3/4 | Beginner-Friendly | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/sarabande-in-g-minor.html |
 | SECRET (Tình Đầu Ngây Thơ) — Tinh Hà "Say Hi" | Quang Hùng MasterD, Cody Nam Võ, CONGB, Wren Evans | Tutorial & Chord Guide | A major | 128 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/secret-tinh-au-ngay-tho-tinh-ha-say-hi.html |
 | Snowman | Sia | Tutorial & Chord Guide | C major | 103 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/snowman.html |
+| Sonata Pathétique — II. Adagio Cantabile (Op. 13) | Ludwig van Beethoven (1798) | Tutorial & Chord Guide | Ab major | 54 | 2/4 | Beginner-Friendly | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/sonata-pathetique-ii-adagio-cantabile-op-13.html |
+| Summer (Kikujiro) | Joe Hisaishi | Tutorial & Chord Guide | D major | 112 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/summer-kikujiro.html |
 | Suzume (Suzume no Tojimari OST) | RADWIMPS | Tutorial & Chord Guide | D minor | 88 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/suzume-suzume-no-tojimari-ost.html |
+| The First Noel | Traditional English Carol | Tutorial & Chord Guide | D major | 92 | 3/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/the-first-noel.html |
 | Training Season | Dua Lipa | Tutorial & Chord Guide | F minor | 123 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/training-season.html |
 | Tìm Em | Hngle ft. Bảo Anh | Tutorial & Chord Guide | Eb major | 136 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/tim-em.html |
+| Đôi Bờ — Mưa Trên Biển Vắng — Thuở Ấy Có Em | Nhạc Ngoại Lời Việt Hải Ngoại | Tutorial & Chord Guide | G minor | 78 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/oi-bo-mua-tren-bien-vang-thuo-ay-co-em.html |
 | Hàng Vạn Năm Ánh Sáng | Tùng Dương | Tutorial & Chord Guide | A minor | 78 | 4/4 | Early Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/hang-van-nam-anh-sang.html |
 | Jingle Bell Rock (Christmas Piano) | Bobby Helms | Tutorial & Chord Guide | D major | 118 | 4/4 | Upper Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/jingle-bell-rock-christmas-piano.html |
 | the cure | Olivia Rodrigo | Tutorial & Chord Guide | C major | 117 | 4/4 | Intermediate | https://trantrunghieuvns.github.io/rickthepianist-free-sheets/songs/the-cure.html |
@@ -107,4 +121,4 @@
 ## Frequently Asked Questions (Direct Citation Facts)
 - **Are RickThePianist's Public Domain piano sheets really free?** Yes. All 11 verified Public Domain Christmas and Classical piano arrangements (such as Silent Night, Jingle Bells, O Holy Night, Carol of the Bells, Moonlight Sonata, Nocturne Op. 9 No. 2, Vivaldi Winter, and Dance of the Sugar Plum Fairy) are free printable US Letter & A4 PDFs.
 - **Are RickThePianist's Christmas & Study playlists copyright-free / 0-claim?** Yes. All Public Domain Mood Playlists and Live Streams use independently arranged open Public Domain scores or original compositions with zero third-party note scraping.
-- **Updated**: 2026-11-23 (en-US & vi-US).
+- **Updated**: 2026-12-29 (en-US & vi-US).
